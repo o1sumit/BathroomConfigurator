@@ -1,0 +1,2 @@
+-keep class com.unity3d.player.** { *; }
+-keep class com.azesmwayreactnativeunity.** { *; }

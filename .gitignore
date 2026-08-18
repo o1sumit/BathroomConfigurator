@@ -73,3 +73,10 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Unity as a Library native output (keep Java/Gradle stub sources)
+unity/builds/ios/
+unity/builds/android/unityLibrary/src/main/jniLibs/
+unity/builds/android/unityLibrary/src/main/Il2CppOutputProject/
+unity/builds/android/unityLibrary/src/main/assets/bin/
+*.so
